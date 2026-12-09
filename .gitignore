@@ -1,0 +1,5 @@
+# Build output produced by main.ts
+/output/
+
+# Local test scratch directory
+/.tmp-test/
